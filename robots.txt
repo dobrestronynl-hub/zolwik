@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-# DEMO: każda strona posiada noindex, nofollow.
-# Po wdrożeniu uzupełnij sitemapę rzeczywistym adresem domeny.
+# Wizualizacja: wszystkie strony HTML mają noindex, nofollow.
