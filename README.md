@@ -48,3 +48,6 @@ Na stronie głównej dodano animowany, płaski znak żółwia w SVG: początkowo
 
 ## Wersja 5 – film i motion design
 Własny 12-sekundowy film animowany (MP4/H.264, 720 × 484, 24 kl./s, bez audio, ok. 404 kB), renderowany z autorskiej sceny SVG z zatwierdzonym logo. Film jest lokalny, ma własny statyczny poster SVG, odtwarza się po preloaderze i zatrzymuje poza ekranem. Sterowanie odtwarzaniem jest dostępne z klawiatury; przy preferencji ograniczonego ruchu lub oszczędzania danych pozostaje statyczny do ręcznego uruchomienia. Źródło animacji znajduje się w `assets/hero-motion.svg`. Dodatkowe animacje przewijania działają przez IntersectionObserver na stronie głównej i podstronach, bez bibliotek zewnętrznych. Logo stopki ma zachowaną naturalną proporcję na wszystkich szerokościach. Zakres SEO, formularz i treść pozostały bez zmian.
+
+## Wersja 6 – czysty film i indywidualne ikony
+Przerenderowano film MP4 bez podpisów wewnątrz klatek (pozostawiono znak marki na samochodzie i graficzny przebieg trasy). Usunięto podpis pod filmem; odtwarzanie obsługuje dyskretny przycisk z ikoną i dostępną nazwą. Zamiast uniwersalnych strzałek wprowadzono ikony kalkulatora, mapy, pinezki, listy kontrolnej, kalendarza i potwierdzenia, zależnie od funkcji. W listach usług pozostawiono wyłącznie dedykowane ikony branżowe. Zmiany dotyczą wszystkich 14 stron.
