@@ -3,3 +3,42 @@
 /* Brand voice: a single editorial introduction, not a second hero. */
 .brand-story{padding:53px 0 0}.brand-story .section-top{padding-bottom:32px;border-bottom:1px solid var(--line);margin-bottom:0}.brand-story .section-top>p{max-width:510px}.brand-story h2{font-size:clamp(34px,4vw,55px)}.hero h1{font-size:clamp(43px,4.7vw,72px)}
 @media(max-width:700px){.hero h1{font-size:clamp(43px,9vw,66px)}.brand-story{padding:36px 0 0}.brand-story .section-top{padding-bottom:23px}}
+
+
+/* V5: motion film and proportional footer logo. */
+.foot-top>div{min-width:0;overflow-wrap:anywhere}
+.foot .foot-logo{display:block;width:165px;max-width:100%;height:auto;max-height:none;object-fit:contain;object-position:left center;aspect-ratio:auto;margin-bottom:12px}
+.hero .reveal{animation:none}
+.hero-media{position:relative;overflow:hidden;background:#eee9df;aspect-ratio:720/484;isolation:isolate;border:1px solid #d6d2c8}
+.hero-film{display:block;width:100%;height:100%;aspect-ratio:720/484;object-fit:contain;max-width:100%}
+.film-toggle{position:absolute;right:11px;bottom:11px;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 11px;background:#fffdf8;color:var(--ink);border:1px solid #c8c9bf;font-size:11px;font-weight:800;cursor:pointer;line-height:1.15;z-index:2;transition:background .25s,border-color .25s}
+.film-toggle[hidden]{display:none}.film-toggle:hover{background:#ffdfc5;border-color:var(--orange)}.film-toggle svg{width:15px;height:15px;flex-shrink:0}.film-toggle .film-pause-icon,.film-toggle.is-playing .film-play-icon{display:none}.film-toggle.is-playing .film-pause-icon{display:block}
+.scene-caption{gap:12px}.scene-caption span{text-align:right}
+/* Motion is progressive enhancement: content is never hidden without an active JS observer. */
+.zw-pending{opacity:0;transform:translateY(25px)}
+.zw-pending[data-zw-motion="left"]{transform:translateX(-22px)}
+.zw-pending[data-zw-motion="right"]{transform:translateX(22px)}
+.zw-pending[data-zw-motion="scale"]{transform:translateY(18px) scale(.98)}
+.zw-pending[data-zw-motion="line"]{transform:translateY(14px)}
+.zw-enter{--zw-duration:1.02s;--zw-ease:cubic-bezier(.2,.72,.24,1);animation:zw-in-up var(--zw-duration) var(--zw-ease) var(--zw-delay,0ms) both}
+.zw-enter[data-zw-motion="left"]{animation-name:zw-in-left}
+.zw-enter[data-zw-motion="right"]{animation-name:zw-in-right}
+.zw-enter[data-zw-motion="scale"]{animation-name:zw-in-scale;--zw-duration:1.2s}
+.zw-enter[data-zw-motion="line"]{animation-name:zw-in-line;--zw-duration:.88s}
+@keyframes zw-in-up{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@keyframes zw-in-left{from{opacity:0;transform:translateX(-22px)}to{opacity:1;transform:translateX(0)}}
+@keyframes zw-in-right{from{opacity:0;transform:translateX(22px)}to{opacity:1;transform:translateX(0)}}
+@keyframes zw-in-scale{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes zw-in-line{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.route-car{--car-width:49px;width:var(--car-width);left:calc(50% - var(--car-width)/2);transition:none}
+.routeband.zw-route-active .route-car{animation:zw-route-drive 4.8s cubic-bezier(.34,.08,.2,1) both}
+@keyframes zw-route-drive{from{left:0}to{left:calc(100% - var(--car-width))}}
+.service-icon svg,.service .arrow,.citylist .arrow,.btn .arrow{transition:transform .35s cubic-bezier(.2,.72,.24,1)}
+.service:hover .service-icon svg,.service:focus-visible .service-icon svg{transform:translateY(-3px) rotate(-4deg)}
+.service:hover .arrow,.citylist a:hover .arrow,.btn:hover .arrow{transform:translate(3px,-3px)}
+.citylist a{transition:color .25s,border-color .25s}.citylist a:hover{border-color:var(--orange)}
+.faq details[open] p{animation:zw-faq-answer .45s ease both}
+@keyframes zw-faq-answer{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:780px){.foot .foot-logo{width:135px}.hero-media{border:0}.film-toggle{right:7px;bottom:7px;min-height:36px;font-size:10px;padding:7px 8px}.route-car{--car-width:30px}.zw-pending[data-zw-motion="left"],.zw-pending[data-zw-motion="right"]{transform:translateY(20px)}.zw-enter[data-zw-motion="left"],.zw-enter[data-zw-motion="right"]{animation-name:zw-in-up}}
+@media(prefers-reduced-motion:reduce){.zw-pending,.zw-enter{opacity:1!important;transform:none!important;animation:none!important}.routeband.zw-route-active .route-car{animation:none!important}.service:hover .service-icon svg,.service:hover .arrow,.citylist a:hover .arrow,.btn:hover .arrow{transform:none}}
+@media print{.zw-pending,.zw-enter{opacity:1!important;transform:none!important;animation:none!important}.film-toggle{display:none!important}}

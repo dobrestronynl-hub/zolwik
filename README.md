@@ -1,7 +1,7 @@
 # Żółwik – wizualizacja strony firmy przeprowadzkowej
 
 ## Uruchomienie
-Wgraj zawartość katalogu (nie sam katalog) do nowego repozytorium `zolwik-przeprowadzki`, gałąź `main`. W GitHub Settings → Pages wybierz Deploy from a branch → main → / (root) → Save. Strona jest statyczna i używa ścieżek względnych; nie potrzebuje npm ani serwera aplikacji. Lokalnie otwórz `index.html` lub uruchom `python -m http.server 8000`.
+Wgraj zawartość katalogu (nie sam katalog) do repozytorium `zolwik`, gałąź `main`. W GitHub Settings → Pages wybierz Deploy from a branch → main → / (root) → Save. Strona jest statyczna i używa ścieżek względnych; nie potrzebuje npm ani serwera aplikacji. Lokalnie otwórz `index.html` lub uruchom `python -m http.server 8000`.
 
 ## Status i zakres
 Demo, 14 statycznych stron (home, 5 usług, 8 miast). Oryginalne logo klienta, autorska wektorowa ilustracja, responsywny układ, dwustopniowy formularz bez transmisji danych. Zakres usług proponowany, niezweryfikowany; numer i e-mail demonstracyjne. Bez fałszywych opinii, liczb, cennika, adresów i gwarancji. Celowo meta robots noindex, nofollow na wszystkich stronach, aby fikcyjna wizualizacja nie trafiła do wyszukiwarki.
@@ -44,3 +44,7 @@ Podmieniono logo na zaakceptowany przez klienta geometryczny znak z żółwiem i
 
 ## Wersja 4 – preloader
 Na stronie głównej dodano animowany, płaski znak żółwia w SVG: początkowo widać jedynie pomarańczowo-granatową skorupę, po czym wysuwa się głowa. Ekran płynnie znika po ok. 2,15 s. Bez zewnętrznych bibliotek, bez blokowania pobierania treści. Pomijany przy wejściu przez kotwicę, w trybie ograniczonego ruchu oraz przy powrocie z pamięci przeglądarki; można go pominąć kliknięciem lub klawiaturą. Podstrony nie mają dodatkowej animacji wejściowej.
+
+
+## Wersja 5 – film i motion design
+Własny 12-sekundowy film animowany (MP4/H.264, 720 × 484, 24 kl./s, bez audio, ok. 404 kB), renderowany z autorskiej sceny SVG z zatwierdzonym logo. Film jest lokalny, ma własny statyczny poster SVG, odtwarza się po preloaderze i zatrzymuje poza ekranem. Sterowanie odtwarzaniem jest dostępne z klawiatury; przy preferencji ograniczonego ruchu lub oszczędzania danych pozostaje statyczny do ręcznego uruchomienia. Źródło animacji znajduje się w `assets/hero-motion.svg`. Dodatkowe animacje przewijania działają przez IntersectionObserver na stronie głównej i podstronach, bez bibliotek zewnętrznych. Logo stopki ma zachowaną naturalną proporcję na wszystkich szerokościach. Zakres SEO, formularz i treść pozostały bez zmian.
